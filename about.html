@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Modhefo — Our Story</title>
+  <meta name="description" content="Three friends, one stubborn obsession with African chilies. The Modhefo story." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Poppins:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="brand"><span class="brand__dot"></span> Modhefo<span class="brand__period">.</span></a>
+      <nav class="nav__links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="about-hero">
+    <div class="about-hero__inner">
+      <p class="scoville__eyebrow">Our story</p>
+      <h1>We grew up<span class="red">eating fire.</span></h1>
+      <p>Modhefo started in a kitchen in Tzaneen, three friends arguing over whose grandmother made the meanest peri-peri. Nobody won. So we bottled the argument.</p>
+    </div>
+  </section>
+
+  <section class="about-split">
+    <img src="images/about.jpg" alt="Hot sauce bottle on African kente textile" loading="lazy" />
+    <div class="copy">
+      <p class="scoville__eyebrow" style="color: var(--olive)">Why we exist</p>
+      <h2>Heat with a passport.</h2>
+      <p>Most hot sauces taste like vinegar wearing a costume. We wanted something honest — sauce that tasted like the place it came from. So we drove. A lot.</p>
+      <p>From Limpopo bird's-eye farms to coastal markets in Maputo, we hunted down chilies that don't show up in spice catalogues. Then we fermented them slow, the way our gogos did, with sea salt and patience.</p>
+      <p>The result is on your table. Three sauces. No filler. Modhefo.</p>
+    </div>
+  </section>
+
+  <section class="rules">
+    <div class="rules__inner">
+      <h2>The rules<br/>we keep.</h2>
+      <div class="rules__grid">
+        <div class="rule">
+          <div class="rule__n">01</div>
+          <h3>Slow Ferment</h3>
+          <p>12 days minimum. We don't rush living things.</p>
+        </div>
+        <div class="rule">
+          <div class="rule__n">02</div>
+          <h3>Whole Chili</h3>
+          <p>Stems, seeds, skin. The whole pepper, the whole flavour.</p>
+        </div>
+        <div class="rule">
+          <div class="rule__n">03</div>
+          <h3>Local First</h3>
+          <p>Every ingredient sourced within 1,200 km of our kitchen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer class="footer">
+    <div class="footer__kente"></div>
+    <div class="footer__grid">
+      <div>
+        <h3>Modhefo <br>Hot Sauce</h3>
+        <p>Hustlers Dream Since 2022.</p>
+      </div>
+      <div>
+        <p class="label">Visit</p>
+        <p>Tzaneen<br/>Limpopo, South Africa</p>
+      </div>
+      <div>
+        <p class="label">Holler</p>
+        <p>@ModhefoHotSauce<br/>082 683 3847</p>
+      </div>
+    </div>
+    <div class="footer__copy">© <span id="year"></span> Modhefo Hot Sauce. <br> Developed by <a href="https://zeroes-and-ones.vercel.app" target="_blank" rel="noopener noreferrer">Zeroes&amp;1s</a>.</div>
+    </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>

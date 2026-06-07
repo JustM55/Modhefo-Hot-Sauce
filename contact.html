@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Modhefo — Say Hello</title>
+  <meta name="description" content="Wholesale, collabs, or just want to say hi? Get in touch with the Modhefo team." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Poppins:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="brand"><span class="brand__dot"></span> Modhefo<span class="brand__period">.</span></a>
+      <nav class="nav__links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="contact-hero">
+    <div class="contact-hero__inner">
+      <p class="scoville__eyebrow" style="color: rgba(45,45,45,0.7)">Get in touch</p>
+      <h1>Holler at<span class="red">the kitchen.</span></h1>
+    </div>
+  </section>
+
+  <section class="contact-grid">
+    <form class="form" data-contact-form>
+      <h2>Send a message</h2>
+      <div data-form-fields>
+        <label class="field">
+          <label>Your name</label>
+          <input type="text" name="name" required />
+        </label>
+        <label class="field">
+          <label>Email</label>
+          <input type="email" name="email" required />
+        </label>
+        <label class="field">
+          <label>What's this about?</label>
+          <select name="topic">
+            <option>Wholesale order</option>
+            <option>Press / collab</option>
+            <option>Just saying hi</option>
+            <option>Complaint (we doubt it)</option>
+          </select>
+        </label>
+        <label class="field">
+          <label>Message</label>
+          <textarea rows="5" name="message"></textarea>
+        </label>
+      </div>
+      <button type="submit" class="btn btn--fire btn--block" data-form-button style="margin-top: 24px;">Send it →</button>
+      <div class="form__msg" data-form-msg>
+        <strong>Message sent 🌶️</strong>
+        <p>We'll get back to you within 48 hours, sauce in hand.</p>
+      </div>
+    </form>
+
+    <aside>
+      <div class="info-card">
+        <div class="label">Wholesale</div>
+        <div class="value">wholesale@modhefo.co</div>
+        <div class="hint">Stocking us in your shop or restaurant.</div>
+      </div>
+      <div class="info-card">
+        <div class="label">Press</div>
+        <div class="value">press@modhefo.co</div>
+        <div class="hint">For features, samples, and shoots.</div>
+      </div>
+      <div class="info-card">
+        <div class="label">Visit the kitchen</div>
+        <div class="value">14 Pepper Lane, Cape Town</div>
+        <div class="hint">Tours every second Saturday.</div>
+      </div>
+      <div class="kente-bar"></div>
+    </aside>
+  </section>
+
+  
+  <footer class="footer">
+    <div class="footer__kente"></div>
+    <div class="footer__grid">
+      <div>
+        <h3>Modhefo <br>Hot Sauce</h3>
+        <p>Hustlers Dream Since 2022.</p>
+      </div>
+      <div>
+        <p class="label">Visit</p>
+        <p>Tzaneen<br/>Limpopo, South Africa</p>
+      </div>
+      <div>
+        <p class="label">Holler</p>
+        <p>@ModhefoHotSauce<br/>082 683 3847</p>
+      </div>
+    </div>
+    <div class="footer__copy">© <span id="year"></span> Modhefo Hot Sauce. <br> Developed by <a href="https://zeroes-and-ones.vercel.app" target="_blank" rel="noopener noreferrer">Zeroes&amp;1s</a>.</div>
+    </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>
